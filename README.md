@@ -31,26 +31,26 @@ regional trends and customer purchasing patterns.
 7. Recommendations
 
 ## Key Findings
-- [Category
+- Category
 Technology         836154.0330
 Furniture          741999.7953
 Office Supplies    719047.0320
 Name: Sales, dtype: float64
-]
-- [Category
+
+- Category
 Technology         145454.9481
 Office Supplies    122490.8008
 Furniture           18451.2728
 Name: Profit, dtype: float64
-]
-- [Region
+
+- Region
 West       725457.8245
 East       678781.2400
 Central    501239.8908
 South      391721.9050
 Name: Sales, dtype: float64
-]
-- [ 
+
+-
 
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
@@ -270,8 +270,8 @@ Name: Sales, dtype: float64
     
   
 
-dtype: float64]
-- [ 
+dtype: float64
+- 
 
     .dataframe tbody tr th:only-of-type {
         vertical-align: middle;
@@ -339,10 +339,8 @@ dtype: float64]
     
   
 
-dtype: float64]
+dtype: float64
 
-## Recommendations
-- 
 ## Business Recommendations
 
 Based on the exploratory data analysis, the following
